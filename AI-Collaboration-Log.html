@@ -1,0 +1,204 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<style>
+  html,body{margin:0;padding:0;background:#f5f6f8;color:#1d1f23;}
+  .wrap{max-width:860px;margin:40px auto;background:#fff;padding:48px 56px;
+        border-radius:14px;box-shadow:0 2px 18px rgba(0,0,0,.06);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.85;}
+  h1{font-size:26px;line-height:1.4;margin:0 0 8px;color:#111;}
+  h2{font-size:20px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #eceef2;color:#222;}
+  h3{font-size:17px;margin:24px 0 8px;color:#333;}
+  h4{font-size:15.5px;margin:18px 0 6px;color:#444;}
+  p{margin:10px 0;}
+  b,strong{color:#111;}
+  ul,ol{margin:10px 0 10px 4px;padding-left:24px;}
+  li{margin:6px 0;}
+  table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14.5px;}
+  th,td{border:1px solid #dcdfe6;padding:9px 12px;text-align:left;vertical-align:top;}
+  th{background:#f0f2f6;font-weight:600;}
+  hr{border:0;border-top:1px solid #eceef2;margin:30px 0;}
+  a{color:#2b6cb0;}
+</style>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title>AI 协作写作日志 / AI Collaboration Log</title>
+  <meta name="CreationTime" content="2026-12-06T22:47:31Z">
+  <meta name="ModificationTime" content="2026-12-06T22:47:31Z">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px Times}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times}
+    p.p3 {margin: 0.0px 36.0px 0.0px 0.0px; font: 12.0px Times}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Times}
+    p.p5 {margin: 5.0px 0.0px 5.0px 0.0px; font: 16.0px Times}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; min-height: 14.0px}
+    li.li2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times}
+    span.s1 {font: 12.0px Times}
+    table.t1 {border-collapse: collapse}
+    td.td1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
+    ul.ul1 {list-style-type: disc}
+  </style>
+</head>
+<body><div class="wrap"><div style="background:#1a1d24;color:#fff;margin:-48px -56px 30px;padding:16px 56px;border-radius:14px 14px 0 0;font-size:14px;display:flex;justify-content:space-between;align-items:center;">
+<span style="font-weight:600;letter-spacing:.5px;">INTERPRETING LAB · AI 协作写作日志</span>
+<a href="./" style="color:#8ab4ff;text-decoration:none;">← 返回作品</a>
+</div>
+<p class="p1"><span class="s1"><b>I</b></span><b>NTERPRETING LAB 与 AI 协作写作日志</b></p>
+<p class="p2">项目名称：INTERPRETING LAB——AI 辅助口译训练平台</p>
+<p class="p2"><b>一、项目背景</b></p>
+<p class="p2">INTERPRETING LAB 是一个面向口译学习者的 AI 辅助训练平台，旨在整合口译训练素材、音频上传与录制、语音转写、AI 智能评估和复盘报告等功能。</p>
+<p class="p2">在项目开发过程中，我主要通过与 AI 多轮沟通，不断完善平台的功能设计和用户交互体验。整个过程并不是一次性生成页面，而是经历了需求提出、初步实现、实际测试、问题反馈和再次修改等环节。以下选取三个具有代表性的迭代阶段进行记录。</p>
+<p class="p2"><b>二、第一轮迭代：训练素材库的设计与完善</b></p>
+<p class="p2"><b>1. 关键 Prompt</b></p>
+<p class="p3">我选择 A：混合模式。请根据这个方向帮我规划 INTERPRETING LAB 第一批内部训练音频素材库。在此基础上，我进一步要求 AI 考虑平台固定训练资源与用户自主上传资源之间的关系，并希望 Dashboard、Practice Training 和 My Audio Lab 等板块能够实现数据联动。</p>
+<p class="p2"><b>2. 遇到的问题</b></p>
+<p class="p2">在最初的页面设计中，平台训练资源相对单一，固定训练音频的数量和质量都不够理想。同时，Speech Repository、YouTube 视频资源和用户自行上传的材料分散在不同板块，缺乏统一的管理逻辑。</p>
+<p class="p2">此外，用户上传的音频和相关资料无法有效沉淀为个人训练资源，导致材料难以重复使用，也不利于形成连续的练习记录。</p>
+<p class="p2"><b>3. 修改过程</b></p>
+<p class="p2">针对上述问题，我与 AI 讨论后，决定采用“平台固定资源＋用户个人资源”的混合模式。</p>
+<p class="p2">具体调整包括：保留平台提供的固定训练素材，为用户提供基础训练资源；增加个人训练材料库，支持用户上传音频及相关文本资料；用户上传的材料经过确认后，可以保存至个人训练库，方便后续检索和重复练习；将 Dashboard、Practice Training 和 My Audio Lab 中的材料进行关联，避免不同页面重复维护资源；对 Speech Repository 和 YouTube 资源进行分类管理，明确不同资源的展示位置。</p>
+<ul class="ul1">
+  <li class="li2"></li>
+</ul>
+<p class="p2"><b>4. 个人判断</b></p>
+<p class="p2">经过这一轮沟通，我认为平台不能仅仅依靠增加音频链接来丰富训练内容，更重要的是建立一套能够持续积累和管理资源的机制。</p>
+<p class="p2">因此，我选择混合资源模式，并将个人材料保存、重复练习和跨页面数据同步作为后续开发的重点。</p>
+<p class="p2"><b>三、第二轮迭代：My Audio Lab 从单一录音功能升级为完整训练流程</b></p>
+<p class="p2"><b>1. 关键 Prompt</b></p>
+<p class="p3">自己上传录音这个功能目前并不完整，只能录音，不能进行撰写，也无法生成复盘报告。请帮我分析应该如何修复。</p>
+<p class="p2">随后，我进一步提出，希望用户能够上传原始音频、录制自己的口译内容，并在提交后获得文字转写和复盘报告。</p>
+<p class="p2"><b>2. 遇到的问题</b></p>
+<p class="p2">在实际体验中，我发现 My Audio Lab 虽然已经具备基础录音功能，但距离真正的口译训练工具仍有一定差距。</p>
+<p class="p2">问题包括：缺少原文、参考译文、术语表和背景知识等材料编辑功能；用户录制完成后，无法自动生成口译转写文本；缺少针对口译表现的评分和具体问题分析；录音暂停、继续、试听和下载等功能不够完善。</p>
+<p class="p2"><b>3. 修改过程</b></p>
+<p class="p2">针对这些问题，我要求 AI 不再仅仅完善录音按钮，而是重新梳理整个训练流程。</p>
+<p class="p2">经过讨论，逐步形成以下功能设计：</p>
+<p class="p2">音频输入： 支持上传原始训练音频，也支持用户直接录制口译内容。</p>
+<p class="p2">材料准备： 提供原文、参考译文、术语表和背景知识等编辑区域。</p>
+<p class="p2">录音控制： 支持开始、暂停、继续、停止、试听和下载。</p>
+<p class="p2">语音转写： 将用户的口译录音转换为文字，便于后续检查和修改。</p>
+<p class="p2">AI 复盘： 根据用户的口译表现生成评分和具体改进建议。</p>
+<p class="p2">历史记录： 保存录音、转写文本和复盘报告，方便用户回顾练习成果。</p>
+<p class="p2"><b>4. 个人判断</b></p>
+<p class="p2">这一轮迭代让我意识到，录音功能只是口译训练的一部分，并不能独立构成完整的训练体验。</p>
+<p class="p2">真正有价值的功能应该是让用户完成从材料准备、口译实践到结果反馈的完整过程。因此，我将开发重点从单一功能修复转向整体训练流程的设计。</p>
+<p class="p2"><b>四、第三轮迭代：DeepSeek AI 接入与一体化复盘流程优化</b></p>
+<p class="p2"><b>1. 关键 Prompt</b></p>
+<p class="p3">My Audio Lab 这个板块需要重点调整，不要太复杂，也不要在右侧设置那么多填写栏，这些内容都可以选填。</p>
+<p class="p3">我希望上传录音之后，能够通过 DeepSeek API 直接进行评定，自动转成文字，并生成复盘报告和评分。我需要的是一个清晰、简洁的一体化流程。</p>
+<p class="p2">同时，我还提出了 Practice Training 页面背景颜色和录音播放器进度条等具体修改要求。</p>
+<p class="p2"><b>2. 遇到的问题</b></p>
+<p class="p2">经过前两轮调整，平台已经具备了相对完整的功能框架，但在实际操作中仍然存在几个明显问题。</p>
+<p class="p2">首先，My Audio Lab 页面右侧的填写栏过多，用户在开始训练之前需要处理大量信息，增加了使用负担。</p>
+<p class="p2">其次，录音播放器的进度条无法拖动，用户不能自由定位音频内容，影响试听和复盘体验。</p>
+<p class="p2">此外，虽然已经规划 AI 评估功能，但语音转写、评分和报告生成尚未真正形成一套完整的自动化流程。</p>
+<p class="p2"><b>3. 修改过程</b></p>
+<p class="p2">针对这些问题，我进一步要求 AI 对页面进行精简，并明确核心功能。</p>
+<p class="p2">第一，简化 My Audio Lab 页面。</p>
+<p class="p2">将主要操作集中为三个部分：</p>
+<p class="p2">Audio Input：上传音频或直接录音。</p>
+<p class="p2">Audio Player：播放、暂停、拖动进度条、试听和下载。AI Review：通过一个明显的按钮启动 AI 评估。</p>
+<p class="p2">文、参考译文、术语表、背景知识和练习笔记等内容改为选填项目，不再强制用户填写。</p>
+<p class="p2">第二，完善录音与播放器功能。</p>
+<p class="p2">要求录音支持真实的暂停和继续操作，而不是仅仅暂停音频播放。同时，修复录音回放进度条，使用户能够通过拖动进度条定位到指定位置。</p>
+<p class="p2">第三，明确 AI 一体化评估流程。</p>
+<p class="p2">我希望最终实现：</p>
+<p class="p2">上传或录制口译音频 → AI 自动转写 → 用户检查转写文本 → AI 自动评分 → 生成完整复盘报告。</p>
+<p class="p2">评分主要包括五个维度：</p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p4"><b>评分维度</b></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p4"><b>权重</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p2">准确性（Accuracy）</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p2">30%</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p2">完整性（Completeness）</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p2">25%</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p2">术语（Terminology）</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p2">15%</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p2">流畅度（Fluency）</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p2">15%</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p2">逻辑与连贯性（Logic &amp; Coherence）</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p2">15%</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p2">第四，明确 AI 评估的依据。</p>
+<p class="p2">在进一步讨论中，我发现，如果用户只上传自己的口译录音，而没有提供原始演讲内容，AI 很难准确判断信息遗漏和翻译准确性。</p>
+<p class="p2">因此，我要求 AI 区分基础评估和对照评估：缺少原文时，不应随意生成准确性和完整性分数；只有文字转写稿时，也不能将发音、语调等无法直接判断的内容作为真实评价。</p>
+<p class="p2">第五，考虑 API 接入成本。</p>
+<p class="p2">由于项目预算有限，我选择 DeepSeek 作为主要 AI 服务，并要求优先核实语音识别接口的可用性、调用方式和费用。同时保留手动转写和离线演示模式，避免 API 暂时无法使用时影响平台展示。</p>
+<p class="p2"><b>4. 参赛者的判断</b></p>
+<p class="p2">这一轮迭代中，我更加明确了产品设计的核心：用户不需要复杂的操作界面，而是需要一个能够真正帮助自己发现口译问题的工具。</p>
+<p class="p2">因此，我主动减少了非必要的填写项目，将 AI 复盘作为核心功能。同时，我也意识到 AI 评分不能只追求自动化，还必须保证评价有依据、结果可信。</p>
+<p class="p2"><b>五、三轮迭代总结与参赛者反思</b></p>
+<p class="p2">通过以上三轮与 AI 的协作，我逐渐明确了 INTERPRETING LAB 的产品定位和核心功能。</p>
+<p class="p2">第一轮主要解决训练资源不足、材料分散的问题，建立了平台资源与个人资源相结合的管理思路。</p>
+<p class="p2">第二轮主要解决训练流程不完整的问题，将音频上传、录音、转写、复盘和历史记录整合起来。</p>
+<p class="p2">第三轮则进一步解决用户操作复杂、AI 功能不够连贯的问题，明确了以 DeepSeek 为基础的一体化智能评估方向。</p>
+<p class="p2">在整个过程中，我并没有完全接受 AI 提供的初始方案，而是通过实际操作不断发现问题，并根据真实使用需求提出修改意见。例如，我发现录音进度条无法拖动、页面填写栏过多、固定训练音频质量不足等问题后，都会进一步要求 AI 定位原因并调整方案。</p>
+<p class="p2">我认为，与 AI 协作的关键并不是让 AI 一次性完成所有开发工作，而是由参赛者明确目标、发现问题、判断方案的合理性，再利用 AI 提高修改和实现效率。</p>
+<p class="p2">目前，项目仍有部分功能需要进一步测试，尤其是 DeepSeek 语音识别接口的实际可用性、录音暂停与继续功能，以及 AI 评估报告的准确性。后续将以真实操作结果作为验收标准，避免将尚未实现或未经验证的功能作为最终成果。</p>
+<p class="p5"><b>六、第四轮迭代：上线后的检查与修正</b></p>
+<p class="p5"><b>1. 关键 Prompt</b></p>
+<p class="p2">项目做到后面，我发现能不能顺畅打开、能不能真正出结果，比页面看起来完整更重要。于是我开始围绕上线和复盘结果继续提要求：</p>
+<ul class="ul1">
+  <li class="li2">“这个链接我打不开，再检查一下。”</li>
+  <li class="li2">“我粘贴了原文和译文之后点 AI 复盘，出现 404，这个怎么办？”</li>
+  <li class="li2">“为什么输入验证码之后一点进入，又返回原来的页面？”</li>
+  <li class="li2">“不要 Demo Mode 了，我只要正式版 Audio Lab，里面的 AI 复盘要完整。”</li>
+  <li class="li2">“为什么在 My Audio Lab 点 AI 复盘还是显示账号已退出？”</li>
+</ul>
+<p class="p5"><b>2. 遇到的问题</b></p>
+<p class="p2">把网站放到 GitHub Pages 之后，原来的一些接口请求不能直接用了。页面能打开，但 AI 复盘一直加载不出来，有的按钮点下去还会出现 404 或者空白页。</p>
+<p class="p2">登录也是一个问题。我输入验证码之后，页面没有正常进入，反而又回到原来那一步；有时候刷新一次，账号状态就失效了。后来我发现，浏览器缓存了旧版脚本，再加上之前残留的登录信息，最后卡在“账号已退出”的提示上，根本拿不到复盘分数。</p>
+<p class="p5"><b>3. 修改过程</b></p>
+<p class="p2">我先让 AI 把站点重新部署到和接口同源的环境，外面用一个干净的链接包起来，这样地址栏看起来还是原来的样子，里面却能正常调用 AI。然后又把原来计划用的 DeepSeek 调用换成平台上可以直接使用的方式，不用再为密钥和跨域问题反复折腾。</p>
+<p class="p2">接着，我要求保留账号和云同步，但不能把登录当成使用 AI 复盘的前提。没有登录也可以直接粘贴文字、生成报告；登录后只是多一个保存练习记录的功能。</p>
+<p class="p2">Demo Mode 那一段时间确实方便测试，但正式交付时容易让人误会，所以我把入口删掉了，只留下 My Audio Lab。这样别人打开网站时，看到的就是一个完整的正式版本，而不是两个模式混在一起。</p>
+<p class="p2">最后，针对缓存和过期登录，我让 AI 给脚本加上版本标记，旧账号状态失效时自动清理，不再弹回登录页。我自己重新开了一个干净的浏览器窗口测试，从主页面进入 My Audio Lab，粘贴转写稿后点生成 AI 复盘，可以拿到带总分和五项维度的完整报告。</p>
+<p class="p5"><b>4. 个人判断</b></p>
+<p class="p2">这一轮我最大的感受是，功能写完不等于项目做完。部署之后的地址、接口能不能调通、登录会不会卡住、浏览器有没有缓存旧文件，这些都会直接影响别人能不能用。</p>
+<p class="p2">我并没有只听 AI 说“已经修复”，而是每次都按真实操作再走一遍：打开链接、进入 Audio Lab、粘贴原文和译文、点复盘、看有没有分数和具体建议。只要结果不对，我就继续把问题说清楚，让 AI 接着改。</p>
+<p class="p2">现在这个版本的基本流程已经能跑通。后面如果需要，我还会继续检查不同浏览器和设备上的表现，尤其是缓存、登录状态和复盘报告的稳定性。对我来说，AI 协作写作最重要的不是一次生成，而是一步一步把作品改到真的可以用。</p>
+<p class="p6"><br></p>
+</div></body>
+</html>
