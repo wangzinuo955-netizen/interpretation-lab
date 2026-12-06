@@ -18,6 +18,18 @@
   #loading .spin { width: 30px; height: 30px; border: 3px solid rgba(255,255,255,.35); border-top-color: #fff; border-radius: 50%; animation: s .8s linear infinite; }
   @keyframes s { to { transform: rotate(360deg); } }
   #loading.hide { opacity: 0; pointer-events: none; }
+  .credit { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .credit-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: rgba(26,29,36,.94); color: #f2f4f8; padding: 7px 18px;
+    font-size: 12.5px; line-height: 1.5; box-shadow: 0 -2px 10px rgba(0,0,0,.18); }
+  .credit-txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .credit-more { background: none; border: 0; color: #8ab4ff; cursor: pointer;
+    font-size: 12.5px; white-space: nowrap; padding: 2px 4px; }
+  .credit-panel { background: #fff; color: #1d1f23; border-top: 1px solid #e3e8f0;
+    padding: 14px 20px 18px; font-size: 13px; line-height: 1.8; }
+  .credit-zh { color: #1a365d; font-weight: 600; }
+  .credit-en { margin-top: 8px; color: #555; }
 </style>
 </head>
 <body>
@@ -33,6 +45,27 @@
   frame.addEventListener('load', showApp);
   setTimeout(showApp, 8000);
   frame.src = APP;
+})();
+</script>
+<div class="credit" id="credit">
+  <div class="credit-bar">
+    <span class="credit-txt">2026 AI Vibe Coding 大赛 · 主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部</span>
+    <button class="credit-more" id="creditMore" type="button">完整署名 ▾</button>
+  </div>
+  <div class="credit-panel" id="creditPanel" hidden>
+    <div class="credit-zh">2026 AI Vibe Coding 大赛<br>主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部</div>
+    <div class="credit-en">2026 AI Vibe Coding Competition<br>Presented by the Division of Intercultural Communication<br>School of Humanities and Social Science<br>The Chinese University of Hong Kong, Shenzhen</div>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('creditMore');
+  var p = document.getElementById('creditPanel');
+  b.addEventListener('click', function () {
+    var open = !p.hidden;
+    p.hidden = open;
+    b.textContent = open ? '完整署名 ▾' : '收起 ▴';
+  });
 })();
 </script>
 </body>
